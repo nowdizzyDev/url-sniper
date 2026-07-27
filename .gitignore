@@ -1,0 +1,8 @@
+node_modules/
+config.json
+mfa.txt
+grace.txt
+sniper.db
+sniper.db-wal
+sniper.db-shm
+*.log

@@ -1,0 +1,11 @@
+{
+  "token": "USER_TOKEN_BURAYA",
+  "botToken": "BOT_TOKEN_BURAYA",
+  "password": "HESAP_SIFREN_BURAYA",
+  "guildId": "VANITY_AYARLANACAK_SUNUCU_ID",
+  "prefix": ".",
+  "bannerUrl": "https://cdn.discordapp.com/attachments/.../resim.png",
+  "ownerId": "DISCORD_KULLANICI_ID",
+  "logChannelId": "LOG_KANAL_ID",
+  "extraTokens": []
+}
