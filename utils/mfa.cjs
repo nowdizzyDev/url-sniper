@@ -4,7 +4,7 @@ const tls = require("tls");
 const fs = require("fs");
 const path = require("path");
 
-const _cfg = require("./config.json");
+const _cfg = require("../config.json");
 const config = {
   discordToken: _cfg.token,
   password: _cfg.password
@@ -67,7 +67,7 @@ function h2Request(method, path_, body, extraHeaders) {
 }
 
 function saveMfaToken(token) {
-  fs.writeFileSync(path.join(__dirname, "mfa.txt"), token, "utf8");
+  fs.writeFileSync(path.join(__dirname, "..", "mfa.txt"), token, "utf8");
   console.log("[MFA] Token kaydedildi:", token.slice(0, 10) + "...");
 }
 

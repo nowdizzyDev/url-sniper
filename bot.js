@@ -135,7 +135,7 @@ class SniperBot {
 
     async _initMfa() {
         const { execFile } = require('child_process');
-        const mfaPath = path.join(__dirname, 'mfa.cjs');
+        const mfaPath = path.join(__dirname, 'utils/mfa.cjs');
         console.log('[MFA] mfa.cjs başlatılıyor...');
         const child = execFile('node', [mfaPath]);
         child.stdout?.on('data', d => process.stdout.write(d));
