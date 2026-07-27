@@ -34,7 +34,6 @@ npm install
 | `password` | Hesap şifresi (MFA için) |
 | `guildId` | Vanity ayarlanacak sunucu ID |
 | `prefix` | Komut prefix'i (varsayılan: `.`) |
-| `webhook` | Discord webhook URL (bildirim için) |
 | `bannerUrl` | DM bildiriminde gösterilecek resim URL |
 | `ownerId` | Komut kullanabilecek kullanıcı ID |
 | `logChannelId` | Claim bildiriminin gönderileceği kanal ID |
